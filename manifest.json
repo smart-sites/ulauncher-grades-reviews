@@ -1,0 +1,33 @@
+{
+  "required_api_version": "^2.0.0",
+  "name": "Grades.com Reviews",
+  "description": "See your Grades.com star rating, review count and the reviews that need a reply for each business. Read-only.",
+  "developer_name": "Grades.com",
+  "icon": "images/icon.png",
+  "options": {
+    "query_debounce": 0.3
+  },
+  "preferences": [
+    {
+      "id": "kw",
+      "type": "keyword",
+      "name": "Grades.com Reviews",
+      "description": "Keyword that opens the extension",
+      "default_value": "gr"
+    },
+    {
+      "id": "api_key",
+      "type": "input",
+      "name": "Grades.com API key",
+      "description": "Create a key with companies:read and reviews:read at https://my.grades.com/connect",
+      "default_value": ""
+    },
+    {
+      "id": "max_businesses",
+      "type": "input",
+      "name": "Most businesses to show",
+      "description": "1 to 50",
+      "default_value": "20"
+    }
+  ]
+}
